@@ -47,6 +47,10 @@ you need access to deliverables classified as internal please get in touch.
 
 
 
+**D5.3** Final Report on Dissemination and Exploitation ([:fontawesome-regular-file-pdf: .pdf][D5.3]{:target="_blank"})
+
+[D5.3]: ../assets/deliverables/PATTERN-D5.3.pdf
+
 ### DISCLAIMER
 
 Some of the deliverables might have not yet been validated by all the funding agencies.
