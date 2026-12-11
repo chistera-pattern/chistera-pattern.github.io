@@ -1,4 +1,4 @@
-# Publications
+Publications
 
 ## Papers
 
@@ -55,6 +55,24 @@ and Privacy, SP 2022, San Francisco, CA, US, May 22-26, pp. 2430-2449. <br>
 [Pre-print](https://arxiv.org/pdf/2511.18379)
 [Slides](https://drive.google.com/file/d/1ijC-KY7DwY0_NRfxxQG07HgPevdole_u/view)
 
+4. Alborch, F., De Kerdrel, T., Faonio, A., Önen, M. Outsourced Private Set Intersection for Pairwise Analytics. Cryptology ePrint Archive, Paper 2026/801. 2026. <br>
+[Pre-print](https://eprint.iacr.org/2026/801)
+
+5. Drăgnoiu, A.E., Dumitru N., Olimid, R.F. On SSI-based Private Decentralized Bidding. Accepted at ICBTA 2026. <br>
+[Pre-print](https://arxiv.org/pdf/2608.22525)
+
+6. Drăgnoiu, A.E., Olimid, R.F. On the Usage of Verifiable Credentials in Privacy-Preserving Federated Analytics, In From Formal Languages to Information Security, A Conference in Honor of Prof. Adrian Atanasiu on His 80th Birthday, Bucharest University Press, 2026. <br>
+[Pre-print](https://arxiv.org/pdf/2609.33004) [Volume](https://editura-unibuc.ro/en/from-formal-languages-to-information-securitya-conference-in-honor-of-prof-adrian-atanasiu-on-his-80th-birthday/)
+
+7. Ivan, M.I.A., Ermis, O., Olimid, R.F., Enhanced Detective: A Dual-Stage Proactive Defense Against Internal Poisoning Attacks in Financial Fraud Detection Using Federated Learning. Under review. <br>
+[Pre-print](https://arxiv.org/pdf/2608.22525)
+
+8. Ermis, O., Khalilzadeh, F., Marques, R., Feltus, C., Barmpounakis, M., Heqi, W., ... & Vitale, F. (2026, August). A Unified Privacy-Preserving Federated Learning Framework for Horizontal and Vertical Data Partitioning. In International Conference on Availability, Reliability and Security (pp. 74-92). Cham: Springer Nature Switzerland. <br>
+[Pre-print](https://drive.google.com/file/d/1goQwCyft7BdtityS9d7lzTJQyE82Rmw3/view)
+
+
+
+
 ## Talks
 
 ### 2024
@@ -82,6 +100,10 @@ interdisciplinaire sur la sécurité globale, WISG 2022, Online, January 26-26.
 [LinkedIn Announcement](https://www.linkedin.com/feed/update/urn:li:activity:7472896079907311616)
 [LinkedIn Post](https://www.linkedin.com/feed/update/urn:li:activity:7475485262614294529)
 
+2. Drăgnoiu, A.E.,  Dumitru N., Olimid, R.F. On the Applicability of Verifiable Credentials (VCs) and Self-Sovereign Identity (SSI) in Cross-Chain Systems, Bidding Protocols, and Privacy-Preserving Federated Analytics (PPFA), 2026 Annual Communication Conference of Research Results at the University of Bucharest, 25-27 November 2026. <br>
+[Poster]
+
+
 ## Software
 
 ### 2025
@@ -94,10 +116,16 @@ Computation Platform_. <br>
 
 1. IdM Arweave [GitHub](https://github.com/andreea-drg-01/arweave-idm)
    
-3. Two MSc thesis in collaboration UB-LIST [GitHub MSc thesis 1](https://github.com/maria19ioana/enhanced-detective-fl) and [GitHub MSc thesis 2](https://github.com/xBisharp/Fed_learning_SecAgg)
+2. Two MSc thesis in collaboration UB-LIST [GitHub MSc thesis 1](https://github.com/maria19ioana/enhanced-detective-fl) and [GitHub MSc thesis 2](https://github.com/xBisharp/Fed_learning_SecAgg)
+   
+3. MPFE Repository [GitHub](https://github.com/dumitrunclt/functional-encryption/) 
 
 ## Miscellaneous
 
+### 2026
+
+1. Joint Meeting PATTTERN - SCEAL <br>
+[SCEAL](https://projects.info.uaic.ro/sceal/index.html) [LinkedIn Post](https://www.linkedin.com/feed/update/urn:li:activity:7507847425567404034)
 <!---
 ### 2021
 
