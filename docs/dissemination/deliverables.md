@@ -18,14 +18,14 @@ you need access to deliverables classified as internal please get in touch.
 
 **D2.1** Use Case Specification ([:fontawesome-regular-file-pdf: .pdf][D2.1]{:target="_blank"})
 
-[D2.1]: https://drive.google.com/file/d/1A18Oll2maAI7JE04mbCjLfHXizuG_-PD/view?usp=sharing
+[D2.1]: https://nextcloud.eurecom.fr/s/oFnJbx6BCcwzNmD
 
 
 ## WP3 Privacy-Preserving Federated Analytics
 
 **D3.1** Preliminary Design of Privacy and Integrity Tools ([:fontawesome-regular-file-pdf: .pdf][D3.1]{:target="_blank"})
 
-[D3.1]: https://drive.google.com/file/d/15B90mbwVy0CvbaTLOgVWYykPXuC_YN0k/view?usp=sharing
+[D3.1]: https://nextcloud.eurecom.fr/s/3sFW9jf8AYs6nFG
 
 
 ## WP4 Validation
@@ -49,7 +49,7 @@ you need access to deliverables classified as internal please get in touch.
 
 **D5.3** Final Report on Dissemination and Exploitation ([:fontawesome-regular-file-pdf: .pdf][D5.3]{:target="_blank"})
 
-[D5.3]: ../assets/deliverables/PATTERN-D5.3.pdf
+[D5.3]: https://nextcloud.eurecom.fr/s/KoR4LGJnGGMc82M
 
 ### DISCLAIMER
 
